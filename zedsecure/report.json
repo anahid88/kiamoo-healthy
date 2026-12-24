@@ -1,0 +1,26 @@
+{
+  "direct": {
+    "vless": 2940,
+    "ss": 2562,
+    "trojan": 262,
+    "vmess": 265,
+    "hysteria2": 2
+  },
+  "converted": {
+    "http": 344,
+    "socks5": 4,
+    "masque": 34
+  },
+  "ovpn": 675,
+  "tor_bridges": 143,
+  "openconnect_zedlinks": 28,
+  "unconvertible": {
+    "incomplete_vless": 6811,
+    "incomplete_ss": 79,
+    "incomplete_trojan": 1956,
+    "incomplete_socks5": 2,
+    "sstp": 251,
+    "wireguard_amnezia": 418
+  },
+  "subscription_total": 6413
+}
