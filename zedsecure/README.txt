@@ -2,7 +2,7 @@ ZedSecure 3.3.0 universal (arm64-v8a + armeabi-v7a) — ready-to-import configs
 =============================================================================
 
 1) ONE-TAP SUBSCRIPTION (main):
-   ALL_ZEDSECURE.txt  -> 6,334 share links (vless/ss/trojan/vmess/hysteria2/http/socks/masque)
+   ALL_ZEDSECURE.txt  -> 5,762 share links (vless/ss/trojan/vmess/hysteria2/http/socks/masque)
    All labels kept in the form  🇺🇸 0001| kiamoo
    Add as a subscription in ZedSecure:
      Servers > Subscriptions > + > From URL
@@ -14,7 +14,7 @@ ZedSecure 3.3.0 universal (arm64-v8a + armeabi-v7a) — ready-to-import configs
    ovpn/*.ovpn  -> import via  Servers > Import > OpenVPN .ovpn (multi-select the folder)
    Each file has inline username/password and its  🇺🇸 0001| kiamoo  label.
 
-3) Tor bridges (148):
+3) Tor bridges (151):
    tor_bridges.txt -> Settings > Tor > Bridges > Own bridges (paste all lines)
    tor_bridges_labeled.txt -> same, with kiamoo labels as comments.
 
@@ -22,8 +22,8 @@ ZedSecure 3.3.0 universal (arm64-v8a + armeabi-v7a) — ready-to-import configs
    openconnect_zedlinks.txt -> zedsecure:// deep links (import one by one via share/intent).
 
 5) NOT importable (no engine / no real config):
-   _unconvertible/sstp.txt (213)
-   _unconvertible/wireguard_amnezia.txt (425)
+   _unconvertible/sstp.txt (243)
+   _unconvertible/wireguard_amnezia.txt (417)
 
 Note: Psiphon, Tor, IKEv2, TUIC, Hysteria2 are already built into ZedSecure's cores.
 AmneziaWG is already 3.x (amneziawg-go/v3).
