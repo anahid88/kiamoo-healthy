@@ -1,26 +1,26 @@
 {
   "direct": {
-    "vless": 2923,
-    "ss": 2590,
+    "vless": 2872,
+    "ss": 2552,
     "trojan": 253,
-    "vmess": 257,
-    "hysteria2": 3
+    "vmess": 252,
+    "hysteria2": 2
   },
   "converted": {
-    "http": 345,
-    "socks5": 5,
+    "http": 346,
+    "socks5": 3,
     "masque": 34
   },
-  "ovpn": 656,
-  "tor_bridges": 146,
+  "ovpn": 672,
+  "tor_bridges": 147,
   "openconnect_zedlinks": 28,
   "unconvertible": {
     "incomplete_vless": 6797,
-    "incomplete_ss": 79,
+    "incomplete_ss": 78,
     "incomplete_trojan": 1954,
     "incomplete_socks5": 2,
-    "sstp": 167,
-    "wireguard_amnezia": 473
+    "sstp": 234,
+    "wireguard_amnezia": 468
   },
-  "subscription_total": 6410
+  "subscription_total": 6314
 }
