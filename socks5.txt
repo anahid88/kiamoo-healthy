@@ -1,6 +1,6 @@
-# protocol: socks5 | healthy: 5 | generated: 2026-12-29T07:56:07
-socks | 103.47.94.9:1080 | 🇮🇳 16257| kiamoo
-socks | 101.91.242.19:6688 | 🇨🇳 16258| kiamoo
-socks | 218.95.39.4:59999 | 🇨🇳 16259| kiamoo
-socks | 218.95.39.5:59999 | 🇨🇳 16260| kiamoo
-socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.87:62000#%F0%9F%87%B2%F0%9F%87%BD%2016261%7C%20kiamoo
+# protocol: socks5 | healthy: 5 | generated: 2026-12-30T07:35:45
+socks | 101.91.242.19:6688 | 🇨🇳 16479| kiamoo
+socks | 103.47.94.9:1080 | 🇮🇳 16480| kiamoo
+socks | 218.95.39.4:59999 | 🇨🇳 16481| kiamoo
+socks | 218.95.39.5:59999 | 🇨🇳 16482| kiamoo
+socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.87:62000#%F0%9F%87%B2%F0%9F%87%BD%2016483%7C%20kiamoo
