@@ -1,2 +1,2 @@
 # Handshake-healthy endpoints without full share-link credentials; not importable into ZedSecure as-is.
-socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.87:62000#%F0%9F%87%B2%F0%9F%87%BD%2016483%7C%20kiamoo
+socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.87:62000#%F0%9F%87%B2%F0%9F%87%BD%2016230%7C%20kiamoo
