@@ -1,0 +1,2 @@
+# protocol: mysterium-noop | healthy: 1 | generated: 2027-01-01T07:52:30
+mysterium-noop | 0x5a77cefa1c53d08b46e8f7937774bf61a8315899: | Hong Kong,HK | brokers=nats://broker.mysterium.network:4222#%F0%9F%87%AB%F0%9F%87%AE%2016511%7C%20kiamoo
